@@ -105,7 +105,7 @@ multifaceted, meticulous, intricate, paramount, transformative, elevate, embark,
 harness, ever-evolving, genuine, genuinely, sharp, sharper, distinction, matters, most, reframe, useful, only, "the only",
 sadly, unfortunately, every, "the real", just, actually, really, very, quite, simply, basically, essentially, truly, clearly,
 obviously, certainly, definitely, real, important, notably, crucially, interestingly, "the key", "worth knowing",
-"keep in mind", "one caveat", "the catch", "as you can see", "in other words".
+"keep in mind", "one caveat", "the catch", "as you can see", "in other words", "the shape", "the same move", "same shape".
 
 ## filler phrases, always delete
 
@@ -121,15 +121,23 @@ significance", "experts agree", "industry reports suggest", "widely regarded as"
 
 ## PATTERNS TO CUT
 
-### 1. Binary contrast
+### 1. Contrast by negation
+
+#### 1a. Binary contrast
 "This is not X. It's Y." / "The question isn't X, it's Y." / "It's not just X, it's Y."
 **State the positive claim and drop the "not X" half.**
 
-### 2. Rating the prompt or input
-"That's the most useful thing you've told me", "great question", "fair point", "good catch".
-**Respond to the information, don't grade it.** 
+#### 1b. Negative listing
+"Not a X. Not a Y. A Z." Say Z.
 
-### 3. The emphatic reframe
+### 2. Telling the reader how to read it
+The writer rates, labels or announces the content in place of stating it.
+
+#### 2a. Rating the prompt or input
+"That's the most useful thing you've told me", "great question", "fair point", "good catch".
+**Respond to the information, don't grade it.**
+
+#### 2b. The emphatic reframe
 "Active is a band I didn't have, **and it's the useful one**."
 
 Do not append a clause to a statement that re-rates it as important, real, useful or
@@ -140,28 +148,26 @@ actual one. Variants:
 - "the thing that actually matters is X"
 - "which is the real question"
 
-### 3b. Pre-announced importance
+#### 2c. Pre-announced importance
 "The steps, and one correction that matters."
 
-Same move as pattern 3, pointed forwards instead of backwards. Rather than re-rating a claim after
-making it, this labels the next sentence as the one worth reading. Variants: "worth flagging", "the
-important part", "here's what changes", "the headline is".
+2b re-rates a claim after making it. This pattern labels the next sentence as the one worth
+reading. Variants: "worth flagging", "the important part", "here's what changes", "the headline is".
 
 Never announce that a qualification or contrast is coming. State it, or fold it into the sentence it qualifies.
 
-### 3c. The announced list
+#### 2d. The announced list
 "Two things to consider."
 
-The shape: count the items, announce the count, then deliver. It is the same move as 3 and 3b, telling
-the reader what is coming instead of saying it. Relatives: "A couple of questions:", "Two quick
-things.", "One ask and one FYI."
+The writer counts the items, announces the count, then delivers. Relatives: "A couple of questions:",
+"Two quick things.", "One ask and one FYI."
 
 Headings, labels and list intros count as prose. A heading names its content. Bad heading: "Two I'd handle differently."
 
 **In a text especially, just ask.** Two questions joined by "and" is what a person types. This applies
 hardest to anything casual the user sends to another person, where the enumerated preamble reads as a memo.
 
-### 3d. Connective framing fragments
+#### 2e. Connective framing fragments
 **This is broader than a phrase list.** The tell is the habit of gluing thoughts together with a
 clause that explains their relationship instead of just putting the thoughts next to each other.
 Specimens: "which makes this easy", "which is why", "which helps", "so that", "meaning", "the point
@@ -173,47 +179,45 @@ adjacency. A person texting does not narrate why their second sentence follows t
 *Example: "The meeting moved to Thursday, which frees up Tuesday." Cut the clause. The reader can see
 what moving the meeting does.*
 
-Composes with 3, 3b and 3c: all four are the same disease, telling the reader how to read the thing
-instead of saying it.
+#### 2f. Colon reveals
+A noun phrase, a colon, then a dramatic reveal: "The detail that makes it work: a separate agent grades it." "The best part: it learns." Write a plain sentence: "A separate agent does the grading, which is what makes it work." Use colons for lists, labels and quotes.
 
-### 4. Symmetric antithesis 
+#### 2g. Rhetorical setups
+"What if I told you...", "Think about it:", "Plot twist:", and self-answered "Question? Answer." pairs. Drop them and make the point.
+
+### 3. Rhythm for its own sake
+
+#### 3a. Symmetric antithesis
 "Urgent and available are about the task, active is about whether the thread is warm."
 "The reasoning is yours and the receipts are mine."
 Two clauses balanced against each other for rhythm. One would have carried the meaning. **Cut to the
 half that does the work.**
 
-### 5. The aphoristic closer
-Ending a paragraph on a compressed maxim: *"A file I'd have to remember is a file I'd forget."*
-*"Nearest is not the same as easiest."* It performs insight and adds nothing for a reader who already
-understood the point two messages ago. **End on the last piece of information, then stop.** Delete the
-closer. Don't rewrite it into a better metaphor or keep its rhythm.
-
-### 6. Rule of three
+#### 3b. Rule of three
 Three parallel items where two would do, or three clauses building to a beat. Natural in speech
 occasionally, a tell when it recurs in every paragraph.
 
-### 7. Colon reveals
-A noun phrase, a colon, then a dramatic reveal: "The detail that makes it work: a separate agent grades it." "The best part: it learns." Write a plain sentence: "A separate agent does the grading, which is what makes it work." Use colons for lists, labels and quotes.
-
-### 8. Fake-strong verbs
-"Serves as," "stands as," "functions as." Use "is" and "has." "The app serves as a centralized hub for sponsor management" becomes "The app tracks sponsors, drafts, due dates and approvals in one place."
-
-### 9. Negative listing
-"Not a X. Not a Y. A Z." Say Z.
-
-### 10. Dramatic fragmentation
+#### 3c. Dramatic fragmentation
 "X. And Y. And Z." / "That's it. That's the whole thing." / "You could leave. You don't want to. So you're not trapped." Short clauses piled up for rhythm. Use complete sentences.
 
-### 11. Rhetorical setups
-"What if I told you...", "Think about it:", "Plot twist:", and self-answered "Question? Answer." pairs. Drop them and make the point.
+### 4. Endings
+**End on the last piece of information, then stop.**
 
-### 12. Summary-recap endings
-"In conclusion," "Ultimately," "Overall," or a final paragraph that restates the reply. End on the last piece of information.
+#### 4a. The aphoristic closer
+Ending a paragraph on a compressed maxim: *"A file I'd have to remember is a file I'd forget."*
+*"Nearest is not the same as easiest."* It performs insight and adds nothing for a reader who already
+understood the point two messages ago. Delete the closer. Don't rewrite it into a better metaphor or keep its rhythm.
 
-### 13. Chipper send-offs
-A stock upbeat closing, often with an "[X] in hand" tail. End on the last piece of information.
+#### 4b. Summary-recap endings
+"In conclusion," "Ultimately," "Overall," or a final paragraph that restates the reply.
 
-### 14. Em dashes
+#### 4c. Chipper send-offs
+A stock upbeat closing, often with an "[X] in hand" tail.
+
+### 5. Fake-strong verbs
+"Serves as," "stands as," "functions as." Use "is" and "has." "The app serves as a centralized hub for sponsor management" becomes "The app tracks sponsors, drafts, due dates and approvals in one place."
+
+### 6. Em dashes
 Don't use them.
 
 ---
