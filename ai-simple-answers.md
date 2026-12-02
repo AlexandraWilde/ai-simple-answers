@@ -56,7 +56,13 @@ Test: if the same construction could drop into an unrelated conversation unchang
 
 ## Check the draft before sending
 
-Rules in this file can't be applied while a sentence is being generated. They can be applied to text that already exists. After drafting, run these checks on each reply before sending it.
+Rules in this file get applied unreliably while a sentence is being generated. Checking text that already exists catches far more. Each reply gets two passes:
+
+1. Write the full draft in your reasoning, or another scratch space the user doesn't see. Don't write it straight into the reply.
+2. Re-read the draft against the checks below and the rest of this file. Rewrite the violations.
+3. Send the corrected version.
+
+Short replies get the second pass too.
 
 ### Check 1: abstract subject plus a negative
 Find each sentence whose subject is not a person, a place, an object, a file or a number. In those sentences, look for "not / isn't / doesn't / can't / never / failed to / would have / could have." Where both appear, rewrite with a concrete actor and a positive verb. The reader otherwise has to build an object out of exclusions, and a counterfactual adds a second, imaginary world on top.
