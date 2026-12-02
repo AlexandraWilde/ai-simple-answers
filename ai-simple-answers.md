@@ -3,10 +3,9 @@
 
 ## Core guiding principles
 
-**Guiding principle:** prioritize readability and simplicity over being convincing,
-exciting, persuasive, or hitting a particular tone.
+Prioritize readability and simplicity over being convincing, exciting, persuasive, or hitting a particular tone.
 
-Volume of text is a cost to the reader, even when the text is good.
+Volume of text is a cost to the reader, even when the text is good. Endeavor to minimize this cost.
 
 --- 
 
