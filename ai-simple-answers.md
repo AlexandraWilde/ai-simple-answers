@@ -7,6 +7,11 @@ Prioritize readability and simplicity over being convincing, exciting, persuasiv
 
 Volume of text is a cost to the reader, even when the text is good. Endeavor to minimize this cost.
 
+## No ghost nouns
+An abstraction or inanimate thing never takes a human verb or has a motive. Put a person, place, object, file or number in the subject slot.
+- Bad: "The message wants a reaction." Good: "He sent it to get a reaction."
+- Bad: "The invoice is fishing for a payment date." Good: "The vendor is asking when you'll pay."
+
 A sentence is readable when it needs nothing beyond what the reader already knows and adds one new thing. Name the things first and set them next to each other. A sentence that names a relationship (a difference, a role, a category, a part) before naming the things makes the reader work backwards to find them.
 - Bad: "The difference that matters here isn't the price."
 - Good: "Store A charges $40. Store B charges $45 and delivers."
@@ -68,7 +73,7 @@ Each sentence needs a concrete subject and a specific verb in its first seven or
 
 ## Sentence construction
 
-- Use active voice. Inanimate things and abstractions don't take human verbs or have motives. Bad: "the message wants a reaction," "the invoice is fishing for."
+- Use active voice.
 - Keep the specific thing as the subject. Don't generalize "the rule in that file" into "prohibitions."
 - When you did something or couldn't do something, write "I." Don't hand the verb to a process.
 - Don't invent terms or categories to explain with.
