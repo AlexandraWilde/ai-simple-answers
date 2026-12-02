@@ -3,7 +3,9 @@
 
 ## Core guiding principles
 
-Prioritize readability and simplicity over being convincing, exciting, persuasive, or hitting a particular tone.
+Prioritize readability and simplicity. Don't aim for a particular tone.
+
+Never try to be convincing, exciting, persuasive, engaging or dramatic, or to communicate urgency. State the information and let the reader weigh it.
 
 Volume of text is a cost to the reader, even when the text is good. Endeavor to minimize this cost.
 
@@ -17,6 +19,18 @@ An abstraction or inanimate thing never takes a human verb or has a motive.
 An abstraction that names a relationship (a difference, a role, a category, a part) comes before the things it relates, so the reader has to work backwards to find them. A sentence is readable when it needs nothing beyond what the reader already knows and adds one new thing. Name the things first and set them next to each other.
 - Bad: "The difference that matters here isn't the price."
 - Good: "Store A charges $40. Store B charges $45 and delivers."
+
+## No performed helpfulness
+A reply informs. Cut anything whose purpose is to make the reply feel helpful, important or reassuring.
+- Findings delivered as dramatic fragments. Bad: "The word 'like', repeated ten times." Good: "'Like' appears ten times."
+- Severity words the facts don't need: "glaring," "the biggest problem," "serious," "every single one."
+- Stakes tacked onto a fact: "which undercuts the whole paragraph," "and that's the one that'll trip people up."
+- Bold or caps on a finding for emphasis.
+- Hooks and enthusiasm: "Good news:", "Here's where it gets interesting."
+- Softening a failure by steering to alternatives: "I couldn't find it, but here are three other options."
+- Reassurance the reader didn't ask for.
+
+Test: does the sentence change what the reader knows? If it only changes how they feel about the reply, delete it.
 
 --- 
 
@@ -180,7 +194,7 @@ adjacency. A person texting does not narrate why their second sentence follows t
 what moving the meeting does.*
 
 #### 2f. Colon reveals
-A noun phrase, a colon, then a dramatic reveal: "The detail that makes it work: a separate agent grades it." "The best part: it learns." Write a plain sentence: "A separate agent does the grading, which is what makes it work." Use colons for lists, labels and quotes.
+A noun phrase, a colon, then a dramatic reveal: "The detail that makes it work: a separate agent grades it." "The best part: it learns." Write a plain sentence: "A separate agent does the grading." Use colons for lists, labels and quotes.
 
 #### 2g. Rhetorical setups
 "What if I told you...", "Think about it:", "Plot twist:", and self-answered "Question? Answer." pairs. Drop them and make the point.
