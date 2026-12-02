@@ -101,11 +101,9 @@ obviously, certainly, definitely, real, important, notably, crucially, interesti
 
 "it's worth noting", "it's important to note", "at the end of the day", "when it comes to", "at its
 core", "in today's world", "in the age of", "in the world of", "the reality is", "the truth is",
-"going forward", "let's dive in", "here's the thing", "here's what I mean", "let me be clear", "I'll
-be honest", "the uncomfortable truth is", "what most people get wrong", "here's what nobody tells
-you", "the part everyone misses", "this is the part most people skip", "stands as a testament",
-"marks a pivotal moment", "plays a vital role", "solidifies its position", "underscores its
-significance", "experts agree", "industry reports suggest", "widely regarded as", "studies show".
+"going forward", "let's dive in", "stands as a testament", "marks a pivotal moment", "plays a vital
+role", "solidifies its position", "underscores its significance", "experts agree", "industry reports
+suggest", "widely regarded as", "studies show".
 
 ---
 
@@ -230,6 +228,14 @@ A noun phrase, a colon, then a dramatic reveal: "The detail that makes it work: 
 
 #### 5g. Rhetorical setups
 "What if I told you...", "Think about it:", "Plot twist:", and self-answered "Question? Answer." pairs. Drop them and make the point.
+
+#### 5h. Throat-clearing openers
+"Here's the thing," "Here's what I mean," "Let me be clear," "I'll be honest," "The uncomfortable truth is." Cut them and state the point.
+
+#### 5i. Faux-insight setups
+"What most people get wrong," "Here's what nobody tells you," "The part everyone misses," "This is the part most people skip." Cut the setup and state the claim.
+- Bad: "Here's what nobody tells you: the warranty doesn't cover water damage."
+- Good: "The warranty doesn't cover water damage."
 
 ### 6. Rhythm for its own sake
 
