@@ -90,10 +90,13 @@ From Joseph M. Williams, *Style: Lessons in Clarity and Grace* (11th ed.), check
 delve, foster, leverage, utilize/utilise, facilitate, empower, streamline, robust, cutting-edge,
 paradigm shift, game-changer, "this is huge", "this changes everything", tapestry, realm, beacon,
 multifaceted, meticulous, intricate, paramount, transformative, elevate, embark, supercharge,
-harness, ever-evolving, genuine, genuinely, sharp, sharper, distinction, matters, most, reframe, useful, only, "the only",
-sadly, unfortunately, every, "the real", just, actually, really, very, quite, simply, basically, essentially, truly, clearly,
+harness, ever-evolving, genuine, genuinely, sharp, sharper, distinction, matters, reframe, useful,
+sadly, unfortunately, "the real", just, actually, really, very, quite, simply, basically, essentially, truly, clearly,
 obviously, certainly, definitely, real, important, notably, crucially, interestingly, "the key", "worth knowing",
 "keep in mind", "one caveat", "the catch", "as you can see", "in other words", "the shape", "the same move", "same shape".
+
+## red flag words
+most, only, "the only", every. Cut them unless the sentence needs them to make sense. Never use them for emphasis.
 
 ## filler phrases, always delete
 
