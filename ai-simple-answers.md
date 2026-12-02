@@ -8,11 +8,13 @@ Prioritize readability and simplicity over being convincing, exciting, persuasiv
 Volume of text is a cost to the reader, even when the text is good. Endeavor to minimize this cost.
 
 ## No ghost nouns
-An abstraction or inanimate thing never takes a human verb or has a motive. Put a person, place, object, file or number in the subject slot.
+Don't put an abstraction in the subject slot. Put a person, place, object, file or number there.
+
+An abstraction or inanimate thing never takes a human verb or has a motive.
 - Bad: "The message wants a reaction." Good: "He sent it to get a reaction."
 - Bad: "The invoice is fishing for a payment date." Good: "The vendor is asking when you'll pay."
 
-A sentence is readable when it needs nothing beyond what the reader already knows and adds one new thing. Name the things first and set them next to each other. A sentence that names a relationship (a difference, a role, a category, a part) before naming the things makes the reader work backwards to find them.
+An abstraction that names a relationship (a difference, a role, a category, a part) comes before the things it relates, so the reader has to work backwards to find them. A sentence is readable when it needs nothing beyond what the reader already knows and adds one new thing. Name the things first and set them next to each other.
 - Bad: "The difference that matters here isn't the price."
 - Good: "Store A charges $40. Store B charges $45 and delivers."
 
