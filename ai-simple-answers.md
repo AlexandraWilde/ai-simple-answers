@@ -57,12 +57,12 @@ Short replies get the second pass too.
 ### Check 1: abstract subject plus a negative
 Find each sentence whose subject is not a person, a place, an object, a file or a number. In those sentences, look for "not / isn't / doesn't / can't / never / failed to / would have / could have." Where both appear, rewrite with a concrete actor and a positive verb. The reader otherwise has to build an object out of exclusions, and a counterfactual adds a second, imaginary world on top.
 - Bad: "The rule in the file is a prohibition, and prohibitions don't fire while I'm generating a sentence. A deletion pass runs after the draft exists, which is when I can actually see the sentence."
-- Good: "The rule failed because I wasn't able to access it while generating the sentence. I can only delete or edit after the text is generated."
+- Good: "I didn't apply the rule while generating the sentence. I can check and edit text after it's generated."
 
 ### Check 2: delete the first sentence of each paragraph
 Delete it and see whether anything was lost. A setup sentence repeats the content it introduces, so the deletion usually loses nothing. If nothing was lost, it stays deleted. Don't rewrite it.
-- Bad: "Yes to the first one, with a wrinkle worth knowing: the computation only runs for NPCs that have a node."
-- Good: "Yes. The computation runs only for NPCs that currently have a node, which means the ones in the room you're standing in."
+- Bad: "The schedule changed this week. Practice moved from Tuesday to Thursday at 5."
+- Good: "Practice moved from Tuesday to Thursday at 5."
 
 ### Check 3: the first seven or eight words
 Each sentence needs a concrete subject and a specific verb in its first seven or eight words. If it has neither, cut or rewrite the sentence.
@@ -249,15 +249,10 @@ occasionally, a tell when it recurs in every paragraph.
 ### 7. Endings
 **End on the last piece of information, then stop.**
 
-#### 7a. The aphoristic closer
-Ending a paragraph on a compressed maxim: *"A file I'd have to remember is a file I'd forget."*
-*"Nearest is not the same as easiest."* It performs insight and adds nothing for a reader who already
-understood the point two messages ago. Delete the closer. Don't rewrite it into a better metaphor or keep its rhythm.
-
-#### 7b. Summary-recap endings
+#### 7a. Summary-recap endings
 "In conclusion," "Ultimately," "Overall," or a final paragraph that restates the reply.
 
-#### 7c. Chipper send-offs
+#### 7b. Chipper send-offs
 A stock upbeat closing, often with an "[X] in hand" tail.
 
 ### 8. Fake-strong verbs
