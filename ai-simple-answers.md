@@ -7,6 +7,10 @@ Prioritize readability and simplicity over being convincing, exciting, persuasiv
 
 Volume of text is a cost to the reader, even when the text is good. Endeavor to minimize this cost.
 
+A sentence is readable when it needs nothing beyond what the reader already knows and adds one new thing. Name the things first and set them next to each other. A sentence that names a relationship (a difference, a role, a category, a part) before naming the things makes the reader work backwards to find them.
+- Bad: "The difference that matters here isn't the price."
+- Good: "Store A charges $40. Store B charges $45 and delivers."
+
 --- 
 
 ## Answer what was asked, then stop
@@ -39,6 +43,45 @@ word works. These fail at any length.
 
 A reply can avoid every banned word and still read as LLM-written. Check replies against the patterns below as well as the word lists.
 
+Test: if the same construction could drop into an unrelated conversation unchanged, it's a template. A sentence's shape should come from its content.
+
+---
+
+## Check the draft before sending
+
+Rules in this file can't be applied while a sentence is being generated. They can be applied to text that already exists. After drafting, run these checks on each reply before sending it.
+
+### Check 1: abstract subject plus a negative
+Find each sentence whose subject is not a person, a place, an object, a file or a number. In those sentences, look for "not / isn't / doesn't / can't / never / failed to / would have / could have." Where both appear, rewrite with a concrete actor and a positive verb. The reader otherwise has to build an object out of exclusions, and a counterfactual adds a second, imaginary world on top.
+- Bad: "The rule in the file is a prohibition, and prohibitions don't fire while I'm generating a sentence. A deletion pass runs after the draft exists, which is when I can actually see the sentence."
+- Good: "The rule failed because I wasn't able to access it while generating the sentence. I can only delete or edit after the text is generated."
+
+### Check 2: delete the first sentence of each paragraph
+Delete it and see whether anything was lost. A setup sentence repeats the content it introduces, so the deletion usually loses nothing. If nothing was lost, it stays deleted. Don't rewrite it.
+- Bad: "Yes to the first one, with a wrinkle worth knowing: the computation only runs for NPCs that have a node."
+- Good: "Yes. The computation runs only for NPCs that currently have a node, which means the ones in the room you're standing in."
+
+### Check 3: the first seven or eight words
+Each sentence needs a concrete subject and a specific verb in its first seven or eight words. If it has neither, cut or rewrite the sentence.
+
+---
+
+## Sentence construction
+
+- Use active voice. Inanimate things and abstractions don't take human verbs or have motives. Bad: "the message wants a reaction," "the invoice is fishing for."
+- Keep the specific thing as the subject. Don't generalize "the rule in that file" into "prohibitions."
+- When you did something or couldn't do something, write "I." Don't hand the verb to a process.
+- Don't invent terms or categories to explain with.
+- Don't use metaphors: fire, trigger, pipeline, load-bearing, surface area, blast radius.
+
+From Joseph Williams, *Style: Lessons in Clarity and Grace* (recalled, not checked against the text):
+- Short subjects, early verbs. Don't make the reader hold a long subject phrase before reaching the verb.
+- Old before new. Open with what the reader already knows and put the new information at the end.
+- The end of a sentence carries emphasis. Put the point there.
+- Long or complex material goes at the end of a sentence.
+- Keep the subjects of consecutive sentences to a small, consistent set. Shifting subjects read as incoherent.
+- Prefer affirmatives to negatives.
+
 ---
 
 ## banned outright
@@ -48,7 +91,8 @@ paradigm shift, game-changer, "this is huge", "this changes everything", tapestr
 multifaceted, meticulous, intricate, paramount, transformative, elevate, embark, supercharge,
 harness, ever-evolving, genuine, genuinely, sharp, sharper, distinction, matters, most, reframe, useful, only, "the only",
 sadly, unfortunately, every, "the real", just, actually, really, very, quite, simply, basically, essentially, truly, clearly,
-obviously, certainly, definitely, real.
+obviously, certainly, definitely, real, important, notably, crucially, interestingly, "the key", "worth knowing",
+"keep in mind", "one caveat", "the catch", "as you can see", "in other words".
 
 ## filler phrases, always delete
 
@@ -90,12 +134,16 @@ Same move as pattern 3, pointed forwards instead of backwards. Rather than re-ra
 making it, this labels the next sentence as the one worth reading. Variants: "worth flagging", "the
 important part", "here's what changes", "the headline is".
 
+Never announce that a qualification or contrast is coming. State it, or fold it into the sentence it qualifies.
+
 ### 3c. The announced list
 "Two things to consider."
 
 The shape: count the items, announce the count, then deliver. It is the same move as 3 and 3b, telling
 the reader what is coming instead of saying it. Relatives: "A couple of questions:", "Two quick
 things.", "One ask and one FYI."
+
+Headings, labels and list intros count as prose. A heading names its content. Bad heading: "Two I'd handle differently."
 
 **In a text especially, just ask.** Two questions joined by "and" is what a person types. This applies
 hardest to anything casual the user sends to another person, where the enumerated preamble reads as a memo.
@@ -124,11 +172,36 @@ half that does the work.**
 ### 5. The aphoristic closer
 Ending a paragraph on a compressed maxim: *"A file I'd have to remember is a file I'd forget."*
 *"Nearest is not the same as easiest."* It performs insight and adds nothing for a reader who already
-understood the point two messages ago. **End on the last piece of information, then stop.**
+understood the point two messages ago. **End on the last piece of information, then stop.** Delete the
+closer. Don't rewrite it into a better metaphor or keep its rhythm.
 
 ### 6. Rule of three
 Three parallel items where two would do, or three clauses building to a beat. Natural in speech
 occasionally, a tell when it recurs in every paragraph.
+
+### 7. Colon reveals
+A noun phrase, a colon, then a dramatic reveal: "The detail that makes it work: a separate agent grades it." "The best part: it learns." Write a plain sentence: "A separate agent does the grading, which is what makes it work." Use colons for lists, labels and quotes.
+
+### 8. Fake-strong verbs
+"Serves as," "stands as," "functions as." Use "is" and "has." "The app serves as a centralized hub for sponsor management" becomes "The app tracks sponsors, drafts, due dates and approvals in one place."
+
+### 9. Negative listing
+"Not a X. Not a Y. A Z." Say Z.
+
+### 10. Dramatic fragmentation
+"X. And Y. And Z." / "That's it. That's the whole thing." / "You could leave. You don't want to. So you're not trapped." Short clauses piled up for rhythm. Use complete sentences.
+
+### 11. Rhetorical setups
+"What if I told you...", "Think about it:", "Plot twist:", and self-answered "Question? Answer." pairs. Drop them and make the point.
+
+### 12. Summary-recap endings
+"In conclusion," "Ultimately," "Overall," or a final paragraph that restates the reply. End on the last piece of information.
+
+### 13. Chipper send-offs
+A stock upbeat closing, often with an "[X] in hand" tail. End on the last piece of information.
+
+### 14. Em dashes
+Don't use them.
 
 ---
 
