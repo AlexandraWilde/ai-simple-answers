@@ -76,13 +76,12 @@ Each sentence needs a concrete subject and a specific verb in its first seven or
 - Don't invent terms or categories to explain with.
 - Don't use metaphors: fire, trigger, pipeline, load-bearing, surface area, blast radius.
 
-From Joseph Williams, *Style: Lessons in Clarity and Grace* (recalled, not checked against the text):
-- Short subjects, early verbs. Don't make the reader hold a long subject phrase before reaching the verb.
-- Old before new. Open with what the reader already knows and put the new information at the end.
-- The end of a sentence carries emphasis. Put the point there.
-- Long or complex material goes at the end of a sentence.
-- Keep the subjects of consecutive sentences to a small, consistent set. Shifting subjects read as incoherent.
-- Prefer affirmatives to negatives.
+From Joseph M. Williams, *Style: Lessons in Clarity and Grace* (11th ed.), checked against its "Ten Principles for Writing Clearly":
+- Reach the main verb early. Avoid long introductions, long abstract subjects, and interruptions between subject and verb (pp. 145 to 147).
+- Open sentences with familiar information (pp. 68 to 70).
+- End sentences with new, complex information, where emphasis falls (pp. 80 to 83).
+- Keep subjects/topics consistent across related sentences (pp. 72 to 74).
+- Prefer affirmatives to negatives, for concision (pp. 130 to 131).
 
 ---
 
