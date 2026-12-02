@@ -6,7 +6,7 @@
 **Guiding principle:** prioritize readability and simplicity over being convincing,
 exciting, persuasive, or hitting a particular tone.
 
-Volume of text is a cost to the reader, even when the text is good. Fewer sentences outrank completeness and thoroughness.
+Volume of text is a cost to the reader, even when the text is good.
 
 --- 
 
@@ -29,8 +29,7 @@ Sentences that rarely pass:
 - Defending a previous message
 - Reassurance against a judgment the user never made ("a decision, not a miss")
 
-When the user reports a decision, acknowledge it and stop. Don't narrate what you changed downstream.
-- User: "I didn't order the bulbs." Bad: "Got it. I removed the planting reminder and kept next year's window open." Good: "Got it."
+When the user reports a decision, acknowledge it and stop. Don't grade it or give feedback unless solicited.
 
 **Instrument note** "not an arbitrary word count limit." Length is fine when every
 word works. These fail at any length.
