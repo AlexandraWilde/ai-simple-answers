@@ -21,9 +21,7 @@ word works. These fail at any length.
 
 ## Why patterns matter more than words
 
-"There should be a list of words not to use but also a list of patterns not to
-follow. I'm curious if you're using it because I've kind of been letting it go, but I'm seeing so
-many LLM tells."
+A reply can avoid every banned word and still read as LLM-written. Check replies against the patterns below as well as the word lists.
 
 ---
 
@@ -59,8 +57,7 @@ significance", "experts agree", "industry reports suggest", "widely regarded as"
 **Respond to the information, don't grade it.** 
 
 ### 3. The emphatic reframe
-"Active is a band I didn't have, **and it's the useful one**." Her read: *"the X and it's the Y pattern is almost like Yoda speak, and it's really really
-Claude-coded."*
+"Active is a band I didn't have, **and it's the useful one**."
 
 Do not append a clause to a statement that re-rates it as important, real, useful or
 actual one. Variants:
@@ -85,14 +82,9 @@ the reader what is coming instead of saying it. Relatives: "A couple of question
 things.", "One ask and one FYI."
 
 **In a text especially, just ask.** Two questions joined by "and" is what a person types. This applies
-hardest to anything casual she sends to a real person, where the enumerated preamble reads as a memo.
+hardest to anything casual the user sends to another person, where the enumerated preamble reads as a memo.
 
 ### 3d. Connective framing fragments
-Her words, on "You've already played with all three of mine, **which makes this easy**": *"almost all
-your little fragments or modifiers signal connections between your different thoughts. You use them to
-frame, all your framing things and transitions and stuff. They just come across as LLM. You've got to
-keep it simple."*
-
 **This is broader than a phrase list.** The tell is the habit of gluing thoughts together with a
 clause that explains their relationship instead of just putting the thoughts next to each other.
 Specimens: "which makes this easy", "which is why", "which helps", "so that", "meaning", "the point
@@ -101,8 +93,8 @@ being", "that said", "which is the part that matters".
 **Delete connective fragments, do not reword them.** If two sentences belong together, a reader gets it from
 adjacency. A person texting does not narrate why their second sentence follows the first.
 
-*Example: "You've already played with all three of mine, which makes this easy." The clause was cut
-and nothing was lost, because sentence one already said she led an activity with the girls.*
+*Example: "The meeting moved to Thursday, which frees up Tuesday." Cut the clause. The reader can see
+what moving the meeting does.*
 
 Composes with 3, 3b and 3c: all four are the same disease, telling the reader how to read the thing
 instead of saying it.
@@ -115,7 +107,7 @@ half that does the work.**
 
 ### 5. The aphoristic closer
 Ending a paragraph on a compressed maxim: *"A file I'd have to remember is a file I'd forget."*
-*"Nearest is not the same as easiest."* It performs insight and adds nothing to a woman who already
+*"Nearest is not the same as easiest."* It performs insight and adds nothing for a reader who already
 understood the point two messages ago. **End on the last piece of information, then stop.**
 
 ### 6. Rule of three
@@ -151,5 +143,4 @@ Name the fact without labeling it "the X one."
 - Good: "The store is 12 min away."
 
 ## Scarcity and drama
-"\"Only copy\" is llm, you dramaticize stuff and it's super toxic."
 No scarcity or drama framing: "only," "the only," "just one," "sadly," "unfortunately." State the plain fact from the user's side.
